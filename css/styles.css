@@ -11433,3 +11433,268 @@ section.resume-section .resume-section-content {
     padding-bottom: 5rem;
   }
 }
+
+/* ===== LIQUID GLASS ===== */
+
+/* Soft gradient canvas — calm lavender & pale amber */
+body {
+  background-color: #faf8fc;
+  background-image:
+    radial-gradient(ellipse at 22% 28%, rgba(124, 108, 178, 0.09) 0%, transparent 52%),
+    radial-gradient(ellipse at 80% 72%, rgba(228, 191, 110, 0.10) 0%, transparent 52%);
+  background-attachment: fixed;
+}
+
+/* Animated blobs — purely decorative */
+body::before,
+body::after {
+  content: '';
+  position: fixed;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: -1;
+  filter: blur(80px);
+}
+
+body::before {
+  width: 700px;
+  height: 700px;
+  background: rgba(124, 108, 178, 0.10);
+  top: -150px;
+  left: 18%;
+  animation: glassOrb1 20s ease-in-out infinite;
+}
+
+body::after {
+  width: 600px;
+  height: 600px;
+  background: rgba(228, 191, 110, 0.11);
+  bottom: -150px;
+  right: 8%;
+  animation: glassOrb2 24s ease-in-out infinite;
+}
+
+@keyframes glassOrb1 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50%       { transform: translate(50px, 80px) scale(1.12); }
+}
+
+@keyframes glassOrb2 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50%       { transform: translate(-60px, -50px) scale(1.10); }
+}
+
+/* Floating iOS-style liquid glass sidebar */
+#sideNav {
+  background: linear-gradient(
+    160deg,
+    rgba(110, 96, 168, 0.58) 0%,
+    rgba(82, 70, 134, 0.70) 100%
+  ) !important;
+  backdrop-filter: blur(32px) saturate(200%);
+  -webkit-backdrop-filter: blur(32px) saturate(200%);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  box-shadow:
+    0 16px 48px rgba(70, 58, 120, 0.28),
+    0 4px 12px rgba(0, 0, 0, 0.10),
+    inset 0 1px 0 rgba(255, 255, 255, 0.45),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+/* Specular sheen across the top of the glass */
+#sideNav::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    rgba(255, 255, 255, 0.22) 0%,
+    rgba(255, 255, 255, 0.05) 28%,
+    transparent 45%,
+    transparent 78%,
+    rgba(255, 255, 255, 0.07) 100%
+  );
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Mobile: floating top capsule */
+@media (max-width: 991.98px) {
+  #sideNav {
+    top: 0.75rem;
+    left: 0.75rem;
+    right: 0.75rem;
+    border-radius: 22px;
+  }
+
+  body {
+    padding-top: 4.75rem;
+  }
+}
+
+/* Desktop: floating glass panel detached from the edges */
+@media (min-width: 992px) {
+  #sideNav {
+    top: 1rem;
+    left: 1rem;
+    height: calc(100vh - 2rem);
+    border-radius: 28px;
+  }
+
+  body {
+    padding-left: 19rem;
+  }
+}
+
+/* iOS pill highlight on nav links */
+#sideNav .navbar-nav .nav-item .nav-link {
+  border-radius: 999px;
+  padding: 0.5rem 1.1rem;
+  transition: background-color 0.25s ease, box-shadow 0.25s ease;
+}
+#sideNav .navbar-nav .nav-item .nav-link:hover,
+#sideNav .navbar-nav .nav-item .nav-link:focus {
+  background-color: rgba(255, 255, 255, 0.20);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+/* iOS liquid glass cards — experience & summary entries */
+section.resume-section .d-flex.flex-column.justify-content-between {
+  background: linear-gradient(
+    150deg,
+    rgba(255, 255, 255, 0.62) 0%,
+    rgba(255, 255, 255, 0.38) 100%
+  );
+  backdrop-filter: blur(28px) saturate(200%);
+  -webkit-backdrop-filter: blur(28px) saturate(200%);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-radius: 26px;
+  padding: 1.75rem 2rem;
+  position: relative;
+  overflow: hidden;
+  box-shadow:
+    0 8px 32px rgba(70, 58, 120, 0.08),
+    0 2px 8px rgba(0, 0, 0, 0.04),
+    inset 0 1px 0 rgba(255, 255, 255, 0.90),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.25);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+}
+
+/* Specular sheen sweeping across the glass */
+section.resume-section .d-flex.flex-column.justify-content-between::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0.45) 0%,
+    rgba(255, 255, 255, 0.08) 22%,
+    transparent 40%
+  );
+  pointer-events: none;
+  opacity: 0.7;
+  transition: opacity 0.35s ease;
+}
+
+section.resume-section .d-flex.flex-column.justify-content-between:hover {
+  transform: translateY(-4px) scale(1.005);
+  box-shadow:
+    0 18px 48px rgba(70, 58, 120, 0.14),
+    0 4px 14px rgba(0, 0, 0, 0.07),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.30);
+}
+
+section.resume-section .d-flex.flex-column.justify-content-between:hover::before {
+  opacity: 1;
+}
+
+/* Floating glass dock — bottom contact bar */
+.container-fluid.bg-dark {
+  background: rgba(28, 30, 34, 0.62) !important;
+  backdrop-filter: blur(28px) saturate(180%);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 999px;
+  bottom: 0.75rem;
+  left: 50%;
+  right: auto;
+  transform: translateX(-50%);
+  width: -moz-fit-content;
+  width: fit-content;
+  max-width: calc(100% - 1.5rem);
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  box-shadow:
+    0 12px 36px rgba(0, 0, 0, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.22);
+}
+.container-fluid.bg-dark .container {
+  padding: 0;
+}
+.container-fluid.bg-dark p {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@media (min-width: 992px) {
+  .container-fluid.bg-dark {
+    left: calc(50% + 9.5rem);
+    max-width: calc(100% - 20.5rem);
+  }
+}
+
+/* Calm purple accent — replaces the orange theme accents */
+a {
+  color: #6d5fa8;
+}
+a:hover {
+  color: #564b88;
+}
+.text-primary {
+  color: #6d5fa8 !important;
+}
+.social-icons .social-icon:hover {
+  background-color: #6d5fa8;
+}
+#sideNav .navbar-toggler:focus {
+  outline-color: #b3a7d6;
+}
+
+/* Agent network — quiet multi-agent motif behind the content */
+.agent-network {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+.agent-network .agent-node {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: agentPulse 6s ease-in-out infinite;
+}
+.agent-network .agent-node:nth-child(odd) {
+  animation-delay: -3s;
+}
+.agent-network .agent-node:nth-child(3n) {
+  animation-delay: -1.5s;
+}
+
+@keyframes agentPulse {
+  0%, 100% { opacity: 0.55; transform: scale(1); }
+  50%      { opacity: 1;    transform: scale(1.25); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body::before,
+  body::after,
+  .agent-network .agent-node {
+    animation: none;
+  }
+}
