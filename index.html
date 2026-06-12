@@ -17,6 +17,58 @@
         <link href="css/styles.css" rel="stylesheet" />
     </head>
     <body id="page-top">
+        <!-- Background agent network (decorative)-->
+        <svg class="agent-network" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <!-- Links between agents-->
+            <g stroke="#8b7ec8" stroke-width="1" opacity="0.16" fill="none">
+                <line x1="180" y1="140" x2="430" y2="90" />
+                <line x1="430" y1="90" x2="720" y2="170" />
+                <line x1="720" y1="170" x2="1030" y2="110" />
+                <line x1="1030" y1="110" x2="1290" y2="200" />
+                <line x1="180" y1="140" x2="260" y2="400" />
+                <line x1="430" y1="90" x2="560" y2="340" />
+                <line x1="720" y1="170" x2="560" y2="340" />
+                <line x1="720" y1="170" x2="880" y2="420" />
+                <line x1="1030" y1="110" x2="1180" y2="380" />
+                <line x1="1290" y1="200" x2="1180" y2="380" />
+                <line x1="260" y1="400" x2="560" y2="340" />
+                <line x1="560" y1="340" x2="880" y2="420" />
+                <line x1="880" y1="420" x2="1180" y2="380" />
+                <line x1="260" y1="400" x2="160" y2="660" />
+                <line x1="260" y1="400" x2="470" y2="640" />
+                <line x1="560" y1="340" x2="470" y2="640" />
+                <line x1="160" y1="660" x2="470" y2="640" />
+                <line x1="470" y1="640" x2="780" y2="700" />
+                <line x1="880" y1="420" x2="780" y2="700" />
+                <line x1="780" y1="700" x2="1100" y2="640" />
+                <line x1="1180" y1="380" x2="1100" y2="640" />
+                <line x1="1100" y1="640" x2="1320" y2="760" />
+            </g>
+            <!-- Agent nodes-->
+            <g>
+                <g class="agent-node"><circle cx="180" cy="140" r="11" fill="#8b7ec8" opacity="0.12"/><circle cx="180" cy="140" r="4" fill="#8b7ec8" opacity="0.5"/></g>
+                <g class="agent-node"><circle cx="430" cy="90" r="11" fill="#e0b95f" opacity="0.14"/><circle cx="430" cy="90" r="4" fill="#e0b95f" opacity="0.55"/></g>
+                <g class="agent-node"><circle cx="720" cy="170" r="13" fill="#8b7ec8" opacity="0.12"/><circle cx="720" cy="170" r="5" fill="#8b7ec8" opacity="0.5"/></g>
+                <g class="agent-node"><circle cx="1030" cy="110" r="11" fill="#8b7ec8" opacity="0.12"/><circle cx="1030" cy="110" r="4" fill="#8b7ec8" opacity="0.5"/></g>
+                <g class="agent-node"><circle cx="1290" cy="200" r="10" fill="#e0b95f" opacity="0.14"/><circle cx="1290" cy="200" r="4" fill="#e0b95f" opacity="0.55"/></g>
+                <g class="agent-node"><circle cx="260" cy="400" r="12" fill="#e0b95f" opacity="0.14"/><circle cx="260" cy="400" r="5" fill="#e0b95f" opacity="0.55"/></g>
+                <g class="agent-node"><circle cx="560" cy="340" r="13" fill="#8b7ec8" opacity="0.12"/><circle cx="560" cy="340" r="5" fill="#8b7ec8" opacity="0.5"/></g>
+                <g class="agent-node"><circle cx="880" cy="420" r="12" fill="#8b7ec8" opacity="0.12"/><circle cx="880" cy="420" r="5" fill="#8b7ec8" opacity="0.5"/></g>
+                <g class="agent-node"><circle cx="1180" cy="380" r="11" fill="#e0b95f" opacity="0.14"/><circle cx="1180" cy="380" r="4" fill="#e0b95f" opacity="0.55"/></g>
+                <g class="agent-node"><circle cx="160" cy="660" r="10" fill="#8b7ec8" opacity="0.12"/><circle cx="160" cy="660" r="4" fill="#8b7ec8" opacity="0.5"/></g>
+                <g class="agent-node"><circle cx="470" cy="640" r="12" fill="#8b7ec8" opacity="0.12"/><circle cx="470" cy="640" r="5" fill="#8b7ec8" opacity="0.5"/></g>
+                <g class="agent-node"><circle cx="780" cy="700" r="11" fill="#e0b95f" opacity="0.14"/><circle cx="780" cy="700" r="4" fill="#e0b95f" opacity="0.55"/></g>
+                <g class="agent-node"><circle cx="1100" cy="640" r="12" fill="#8b7ec8" opacity="0.12"/><circle cx="1100" cy="640" r="5" fill="#8b7ec8" opacity="0.5"/></g>
+                <g class="agent-node"><circle cx="1320" cy="760" r="10" fill="#e0b95f" opacity="0.14"/><circle cx="1320" cy="760" r="4" fill="#e0b95f" opacity="0.55"/></g>
+            </g>
+            <!-- Messages travelling between agents-->
+            <g>
+                <circle r="3" fill="#e0b95f" opacity="0.6"><animateMotion dur="7s" repeatCount="indefinite" path="M430,90 L560,340 L880,420" /></circle>
+                <circle r="3" fill="#8b7ec8" opacity="0.55"><animateMotion dur="9s" begin="-3s" repeatCount="indefinite" path="M1030,110 L1180,380 L1100,640" /></circle>
+                <circle r="3" fill="#8b7ec8" opacity="0.55"><animateMotion dur="8s" begin="-5s" repeatCount="indefinite" path="M260,400 L470,640 L780,700" /></circle>
+                <circle r="3" fill="#e0b95f" opacity="0.6"><animateMotion dur="10s" begin="-2s" repeatCount="indefinite" path="M880,420 L560,340 L260,400" /></circle>
+            </g>
+        </svg>
         <!-- Navigation-->
         <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
             <a class="navbar-brand js-scroll-trigger" href="#page-top">
@@ -46,7 +98,7 @@
                        Goa India, Phone : +919511851440
                         <a class="text-primary" href="mailto:name@email.com">aldrin.a.fernandes@gmail.com</a>
                     </div>
-                    <p class="lead mb-5">I am a highly skilled Machine Learning Engineer with over 6 years of experience across diverse industries such as Automotive, Banking, Manufacturing, Energy, and Retail. I am collaborative and passionate about continuous learning and have a proven ability to implement robust systems within expected project timelines for customer-centric and stakeholder-centric applications. I have extensive experience collaborating with customers to elicit requirements, design, and implement robust automated machine learning pipelines, ensuring efficient and accurate model deployments.</p>
+                    <p class="lead mb-5">I am a highly skilled Machine Learning Engineer with over 7 years of experience across diverse industries such as Automotive, Banking, Manufacturing, Energy, and Retail. I am collaborative and passionate about continuous learning and have a proven ability to implement robust systems within expected project timelines for customer-centric and stakeholder-centric applications. I have extensive experience collaborating with customers to elicit requirements, design, and implement robust automated machine learning pipelines, ensuring efficient and accurate model deployments.</p>
                     <div class="subheading mb-3">Programming Languages & Tools</div>
                     <ul class="list-inline dev-icons">
                         <li class="list-inline-item"><i class="fab fa-python"></i></li>
@@ -64,6 +116,20 @@
                         <li class="list-inline-item"><span class="iconify" data-icon="cib:redis"></span></li>
                         <li class="list-inline-item"><span class="iconify" data-icon="tabler:brand-databricks"></span></li>
                         <li class="list-inline-item"><span class="iconify" data-icon="simple-icons:openai"></span></li>
+                    </ul>
+                    <ul class="list-inline dev-icons">
+                        <li class="list-inline-item"><span class="iconify" data-icon="codicon:azure"></span></li>
+                        <li class="list-inline-item"><span class="iconify" data-icon="simple-icons:pytorch"></span></li>
+                        <li class="list-inline-item"><span class="iconify" data-icon="simple-icons:langchain"></span></li>
+                        <li class="list-inline-item"><span class="iconify" data-icon="simple-icons:huggingface"></span></li>
+                        <li class="list-inline-item"><span class="iconify" data-icon="simple-icons:onnx"></span></li>
+                        <li class="list-inline-item"><span class="iconify" data-icon="simple-icons:ollama"></span></li>
+                        <li class="list-inline-item"><span class="iconify" data-icon="simple-icons:githubactions"></span></li>
+                        <li class="list-inline-item"><span class="iconify" data-icon="cib:nginx"></span></li>
+                        <li class="list-inline-item"><span class="iconify" data-icon="cib:oracle"></span></li>
+                        <li class="list-inline-item"><span class="iconify" data-icon="simple-icons:okta"></span></li>
+                        <li class="list-inline-item"><span class="iconify" data-icon="simple-icons:dynatrace"></span></li>
+                        <li class="list-inline-item"><span class="iconify" data-icon="simple-icons:ray"></span></li>
                     </ul>
                     <div class="subheading mb-3">Connect with me on: </div>
                     <div class="social-icons">
@@ -85,32 +151,39 @@
                             <ul class="fa-ul mb-0">
                                 <li>
                                     <span class="fa-li"><i class="fa fa-caret-right"></i></span>
-                                    Developed an LLM gateway service to provide seamless access to both cloud-based and on-premises Large Language Models (LLMs). This service incorporates features such as unified client APIs, guardrails for user queries and LLM responses, and rate-limiting capabilities at both the model and application levels.
-
+                                    Designed a modular, production-grade LLM gateway with a LiteLLM proxy for unified provider-agnostic access, Responsible AI guardrails (Palo Alto, WitnessAI), multi-region high availability, and automated ServiceNow incident management.
                                 </li>
                                 <li>
                                     <span class="fa-li"><i class="fa fa-caret-right"></i></span>
-                                    Implemented RAG for a LLM based chatbot for customer support team, that reduced time per resolution and training for the customer support executives.
+                                    Built multi-agent AI systems (Merchant Assistance, IT Helpdesk, E-Commerce Shopping Assistant) using Autogen, DSPy, and LangGraph, deployed on Azure Kubernetes Service.
                                 </li>
                                 <li>
                                     <span class="fa-li"><i class="fa fa-caret-right"></i></span>
-                                    Productionized Recommendation system using high-throughput APIs, with pipeline for ingestion, enrichment and scoring. 
+                                    Engineered an MCP server and Custom GPT integration for finance teams, enabling near real-time natural language access to sales data, replacing weekly reporting cycles.
                                 </li>
                                 <li>
                                     <span class="fa-li"><i class="fa fa-caret-right"></i></span>
-                                    Performed exploratory data analysis (EDA) for a solar irradiance prediction task. Built time series forecasting with MAPE within 3-7% and served the model using inference API.
+                                    Implemented RAG for an LLM-based chatbot for customer support, reducing time per resolution and training overhead for support executives.
                                 </li>
                                 <li>
                                     <span class="fa-li"><i class="fa fa-caret-right"></i></span>
-                                    Modelled Digital Twins for visualizing the machine vision-based solution on factory floor and deployed the IoT enabled machine vision-based model to monitor and control PLCs remotely.
+                                    Productionized a Recommendation system using high-throughput APIs, with pipelines for ingestion, enrichment, and scoring. Increased average basket value by 30%.
                                 </li>
                                 <li>
                                     <span class="fa-li"><i class="fa fa-caret-right"></i></span>
-                                    Performed feature engineering for predicting fuel economy and built pipelines for feature engineering and scoring in Azure Synapse with scheduled trigger. Also implemented model drift using data drift with summary statics.
-                                </li>              
+                                    Built time series forecasting for solar irradiance prediction with MAPE within 3-7% and served the model via AzureML managed inference endpoint.
+                                </li>
+                                <li>
+                                    <span class="fa-li"><i class="fa fa-caret-right"></i></span>
+                                    Modelled Digital Twins for machine vision on the factory floor and deployed IoT-enabled models to monitor and control PLCs remotely.
+                                </li>
+                                <li>
+                                    <span class="fa-li"><i class="fa fa-caret-right"></i></span>
+                                    Performed feature engineering for predicting fuel economy and built pipelines for feature engineering and scoring in Azure Synapse with scheduled triggers.
+                                </li>
                             </ul>
                         </div>
-                        <div class="flex-shrink-0"><span class="text-primary">Projects - 6</span></div>
+                        <div class="flex-shrink-0"><span class="text-primary">Projects - 13</span></div>
                     </div>
                     <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
                         <div class="flex-grow-1">
@@ -140,24 +213,65 @@
                         <div class="flex-grow-1">
                             <h3 class="mb-0">Senior Machine Learning Engineer</h3>
                             <div class="subheading mb-3">Tiger Analytics</div>
-                            <h4>Marchant Assistance [Autogen, Azure Kubernetes Service, Nginx, Chainlit]</h4>
+                            <h4>LLM Gateway [Azure AI Foundry, LiteLLM, OpenAI, Docker, GitHub Workflows, Okta, Redis, Azure Kubernetes Service, Nginx]</h4>
                             <ul>
-                                <li>Designed and deployed multi-agent conversational AI systems to automate key business processes.</li>
-                                <li>The Merchant Assistance system streamlined merchant operations through a six-agent architecture, enabling data-driven insights, automated analysis, and user-triggered actions such as inventory management and discount updates.</li>
-                                <li>Specilised Agents were created for OLAP data retrieval, domain related information integration, planning, development, analytical functions and to raise ServiceNow ticket.</li>
+                                <li>Designed a modular LLM service with a LiteLLM proxy for unified, provider-agnostic access; a logging system streaming to Redis Streams; and a Log Consumer persisting data to Oracle Database with configurable failure thresholds per provider, model, and application.</li>
+                                <li>Integrated Dynatrace for enhanced observability and implemented async hooks to stream additional data to Redis, enabling a resilient, anti-fragile logging architecture.</li>
+                                <li>Extended the service with Responsible AI capabilities using Dependency Inversion, enabling seamless integration of guardrail providers — currently Palo Alto and WitnessAI.</li>
+                                <li>Ensured high availability through multi-region distribution with priority-based routing, and implemented automated ServiceNow ticket creation and auto-resolution on failures.</li>
+                                <li>Developed CI/CD pipelines using GitHub Workflows to build and deploy the service across multiple regions and environments.</li>
                             </ul>
-                            <h4>IT-Helpdesk [Autogen, Azure AI Search, Azure Kubernetes Service, Nginx, Chainlit, GitHub Workflows]</h4>
+                            <h4>CustomGPT for Finance Team [FastAPI, Azure Blob Storage, AKS]</h4>
                             <ul>
-                                <li>Developed a customer-facing helpdesk agent to automate resolution of common in-store equipment setup issues (routers, printers, labellers).</li>
-                                <li>Implemented a four-agent architecture, including: a moderator for query routing, a gated RAG document retrieval agent, a summarization agent for concise instructions, a ServiceNow ticket generation agent, and an SSH-based agent to reset services remotely.</li>
-                                <li>CI/CD pipelines were developed to build and deploy the service using GitHub workflows to different environment.</li>
+                                <li>Engineered an MCP server providing real-time exposure of planned and actual sales data per store, including data snapshots.</li>
+                                <li>Created a secure GPT Action wrapper to make finance data available to Custom GPTs via OIDC authentication.</li>
+                                <li>Reduced financial reporting cycles from weekly reports to near real-time natural language interactions for finance stakeholders.</li>
+                            </ul>
+                            <h4>E-Commerce Shopping Assistant [DSPy, FastAPI, Azure AI Search, Azure OpenAI, MCP]</h4>
+                            <ul>
+                                <li>Leading the ML team for an LLM-based chatbot for a client's e-commerce website with multi-region deployment for high availability.</li>
+                                <li>The chatbot operates as an AI Workflow across two stages: Uncover State (gaining insight on the user query) and Recommend/DIY/Comparison State (recommending products, providing DIY steps, or comparing products/brands).</li>
+                                <li>Adopted prompt programming over traditional prompt engineering to ensure a coherent chatbot experience even when the underlying LLM model is changed.</li>
+                                <li>Incorporated customer feedback from control groups in close collaboration with business stakeholders.</li>
+                            </ul>
+                            <h4>LLM Deployment and Fine-Tuning [Azure AI Foundry, Hugging Face, ONNX Runtime GenAI, TensorRT-LLM]</h4>
+                            <ul>
+                                <li>Deployed Microsoft's Phi-3 4k/128k models end-to-end on a GPU/CPU-based node-pool on AKS using ONNX Runtime GenAI with INT-4/FLOAT8 quantization.</li>
+                                <li>Benchmarked models against TTFT, TPS, and ITL metrics to quantify the performance of self-hosted vs. cloud-managed LLMs.</li>
+                                <li>Fine-tuned GPT-4.1-nano with client product catalogue context across 5 categories (100 products).</li>
+                            </ul>
+                            <h4>Merchant Assistance [Autogen, AKS, Chainlit]</h4>
+                            <ul>
+                                <li>Designed and developed a multi-agent merchant assistant providing sales insights and inventory management support through 5 specialized agents: Planning, Retail Domain Expert, Python Code with sandbox executor, Analyst, and Inventory Management.</li>
+                                <li>Incorporated human validation as a key feature to maintain human control over the system.</li>
+                                <li>Built an LLM-based task manager that converts planning steps to concise tasks and tracks completion across agent responses.</li>
+                                <li>Worked on the UI and Autogen integration with Chainlit.</li>
+                            </ul>
+                            <h4>IT-Helpdesk [Autogen, Chainlit, Azure AI Search]</h4>
+                            <ul>
+                                <li>Designed and developed a multi-agent IT helpdesk PoC with 4 agents for context retrieval, ServiceNow ticket creation, service reset via APIs, and summarization.</li>
+                                <li>Built the chatbot UI using Chainlit with visibility elements tracking active agents and current steps being performed.</li>
+                                <li>Deployed the solution on AKS, served through an endpoint on the client network, with GitHub Workflows for CI/CD.</li>
                             </ul>
                             <h4>Web-Explorer [LangChain, LangGraph]</h4>
                             <ul>
-                                <li>Leading the requirements elicitation for a web browser automation project that will enhance LangGraph's Web-Voyager with multi-agent capabilities. This project will automate static workflows, such as employee onboarding/termination and competitor product description scraping, to improve operational efficiency.</li>
+                                <li>Led requirements elicitation for a web browser automation platform enhancing LangGraph's Web-Voyager with multi-agent capabilities.</li>
+                                <li>Automates static workflows including employee onboarding/termination, competitor product description scraping, and natural language-driven website testing.</li>
+                                <li>Business stakeholders can now write ad-hoc tests for live websites with minimum technical debt.</li>
                             </ul>
                         </div>
                         <div class="flex-shrink-0"><span class="text-primary">January 2025 - Present</span></div>
+                    </div>
+                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+                        <div class="flex-grow-1">
+                            <h3 class="mb-0">Offshore Lead</h3>
+                            <div class="subheading mb-3">Tiger Analytics</div>
+                            <ul>
+                                <li>Led a 3-member team in the development and delivery of an LLM-based chatbot, defining project timelines, managing deliverables, and contributing technically to ensure successful completion.</li>
+                                <li>Led a team of 5 engineers in the development and productionization of a custom LLM gateway service, establishing KPIs and consistently exceeding performance targets.</li>
+                            </ul>
+                        </div>
+                        <div class="flex-shrink-0"><span class="text-primary">March 2024 - Present</span></div>
                     </div>
                     <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
                         <div class="flex-grow-1">
@@ -180,7 +294,7 @@
                             </ul>
                             <h4>Recommendation systems for e-commerce</h4>
                             <ul>
-                                <li>Trained item-based collaborative recommendation filter for approx. 50000 products of the total 125000.[PySpark, Azure Databricks]</li>
+                                <li>Trained item-based collaborative recommendation filter for approx. 50000 products of the total 125000, which increased the average basket value by 30%. [PySpark, Azure Databricks]</li>
                                 <li>Build a service for Delivering recommendations through a high-throughput API utilizing the Top-K filter from Redis. [Fast-API, Kubernetes, Debezium, and Redis Enterprise Solutions]</li>
                                 <li>CI/CD pipelines were developed to build and deploy the service using GitHub workflows. [GitHub workflows]</li>
                                 <li>Implemented ingestion, enrichment and scoring workflows for the recommendation system in Databricks workflows and scheduled them as per requirements. [Databricks, Oracle SQL]</li>
@@ -214,7 +328,7 @@
                     </div>
                     <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
                         <div class="flex-grow-1">
-                            <h3 class="mb-0">Systems Engineer- Machine Learning Engineer</h3>
+                            <h3 class="mb-0">Systems Engineer</h3>
                             <div class="subheading mb-3">TATA Consultancy Services</div>
                             <h4>Developing Subsystems for L2 and L3 Autonomous Vehicle</h4>
                             <ul>
